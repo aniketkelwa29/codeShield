@@ -1,0 +1,64 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:padding="40dp"
+    android:gravity="center"
+    android:background="@color/white">
+
+    <!-- Icon -->
+    <TextView
+        android:layout_width="80dp"
+        android:layout_height="80dp"
+        android:text="📞"
+        android:textSize="60sp"
+        android:gravity="center"
+        android:layout_marginBottom="50dp" />
+
+    <!-- Title -->
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="@string/incoming_call"
+        android:textSize="42sp"
+        android:textStyle="bold"
+        android:textColor="@color/primary_blue"
+        android:gravity="center"
+        android:layout_marginBottom="30dp" />
+
+    <!-- Question -->
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="@string/enable_protection_for_call"
+        android:textSize="24sp"
+        android:textStyle="bold"
+        android:textColor="@color/dark_gray"
+        android:gravity="center"
+        android:layout_marginBottom="80dp" />
+
+    <!-- YES Button -->
+    <Button
+        android:id="@+id/yes_btn"
+        android:layout_width="match_parent"
+        android:layout_height="90dp"
+        android:text="@string/yes"
+        android:textSize="28sp"
+        android:textStyle="bold"
+        android:textColor="@android:color/white"
+        android:background="@drawable/btn_protection_toggle"
+        android:layout_marginBottom="20dp" />
+
+    <!-- NO Button -->
+    <Button
+        android:id="@+id/no_btn"
+        android:layout_width="match_parent"
+        android:layout_height="90dp"
+        android:text="@string/no"
+        android:textSize="28sp"
+        android:textStyle="bold"
+        android:textColor="@color/dark_gray"
+        android:background="@drawable/card_background" />
+
+</LinearLayout>

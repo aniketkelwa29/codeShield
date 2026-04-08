@@ -1,0 +1,37 @@
+# Project files
+.idea/
+.gradle/
+build/
+local.properties
+
+# Editor files
+*.iml
+*.swp
+*.swo
+*~
+.DS_Store
+
+# Compiled files
+*.class
+*.jar
+*.war
+*.aar
+
+# Android
+.classpath
+.project
+.settings/
+*.apk
+*.dex
+*.so
+bin/
+
+# Gradle
+.gradle
+gradlew
+gradlew.bat
+
+# Built application files
+*.apk
+*.ap_
+*.aab

@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">CodeShield</string>
+    
+    <!-- Home Screen Strings -->
+    <string name="protection_enabled">Protection is ON</string>
+    <string name="protection_disabled">Protection is OFF</string>
+    <string name="enable_protection">Enable Protection</string>
+    <string name="disable_protection">Disable Protection</string>
+    <string name="status_label">Status</string>
+    
+    <!-- Call Detection Strings -->
+    <string name="incoming_call">Incoming Call</string>
+    <string name="enable_protection_for_call">Enable protection for this call?</string>
+    <string name="yes">YES</string>
+    <string name="no">NO</string>
+    
+    <!-- Call Monitoring Strings -->
+    <string name="listening">Listening…</string>
+    <string name="call_in_progress">Call in progress</string>
+    <string name="transcription_placeholder">Waiting for conversation…</string>
+    <string name="end_call">End Call</string>
+    
+    <!-- Alert Strings -->
+    <string name="scam_alert_title">SCAM ALERT</string>
+    <string name="scam_alert_message">DO NOT share OTP or bank details!</string>
+    <string name="suspicious_activity_detected">Suspicious activity detected</string>
+    <string name="ignore">Ignore</string>
+    
+    <!-- Sensitive Keywords -->
+    <string name="keyword_otp">OTP</string>
+    <string name="keyword_pin">PIN</string>
+    <string name="keyword_password">Password</string>
+    <string name="keyword_cvv">CVV</string>
+    <string name="keyword_bank_details">bank details</string>
+    
+    <!-- Call History Strings -->
+    <string name="call_history">Call History &amp; Alerts</string>
+    <string name="no_suspicious_keywords">No suspicious keywords detected</string>
+    <string name="call_blocked_high_risk">Call blocked - High risk detected</string>
+    <string name="keywords_detected">Keywords: </string>
+    
+</resources>

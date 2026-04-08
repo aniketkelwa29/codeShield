@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    
+    <!-- Define colors used throughout the app -->
+    
+    <!-- Primary Colors -->
+    <color name="primary_blue">#0066FF</color>
+    <color name="primary_dark_blue">#0052CC</color>
+    
+    <!-- Alert Colors -->
+    <color name="alert_red">#FF0000</color>
+    <color name="alert_dark_red">#880000</color>
+    <color name="alert_light_red">#CC0000</color>
+    
+    <!-- Neutral Colors -->
+    <color name="white">#FFFFFF</color>
+    <color name="black">#000000</color>
+    <color name="light_gray">#F0F0F0</color>
+    <color name="medium_gray">#CCCCCC</color>
+    <color name="dark_gray">#333333</color>
+    <color name="text_gray">#666666</color>
+    
+    <!-- Status Colors -->
+    <color name="green_success">#4CAF50</color>
+    <color name="orange_warning">#FF9800</color>
+    
+</resources>

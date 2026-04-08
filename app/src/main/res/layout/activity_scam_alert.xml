@@ -1,0 +1,96 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:padding="30dp"
+    android:gravity="center"
+    android:background="@color/alert_red">
+
+    <!-- Alert Icon with Animation -->
+    <TextView
+        android:layout_width="100dp"
+        android:layout_height="100dp"
+        android:text="⚠️"
+        android:textSize="80sp"
+        android:gravity="center"
+        android:layout_marginBottom="40dp" />
+
+    <!-- Alert Title -->
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="@string/scam_alert_title"
+        android:textSize="48sp"
+        android:textStyle="bold"
+        android:textColor="@android:color/white"
+        android:gravity="center"
+        android:layout_marginBottom="20dp" />
+
+    <!-- Alert Message -->
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="@string/scam_alert_message"
+        android:textSize="28sp"
+        android:textStyle="bold"
+        android:textColor="@android:color/white"
+        android:gravity="center"
+        android:layout_marginBottom="60dp"
+        android:lineSpacingExtra="6dp" />
+
+    <!-- Detected Content Box -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="18dp"
+        android:background="#CC0000"
+        android:layout_marginBottom="60dp"
+        android:gravity="center">
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Detected Keywords:"
+            android:textSize="14sp"
+            android:textStyle="bold"
+            android:textColor="@android:color/white"
+            android:layout_marginBottom="8dp" />
+
+        <TextView
+            android:id="@+id/detected_content"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:textSize="18sp"
+            android:textColor="@android:color/white"
+            android:gravity="center"
+            android:textStyle="bold" />
+
+    </LinearLayout>
+
+    <!-- Action Buttons -->
+    <Button
+        android:id="@+id/alert_end_call_btn"
+        android:layout_width="match_parent"
+        android:layout_height="95dp"
+        android:text="@string/end_call"
+        android:textSize="28sp"
+        android:textStyle="bold"
+        android:textColor="@color/alert_red"
+        android:background="@android:color/white"
+        android:layout_marginBottom="20dp"
+        android:elevation="8dp" />
+
+    <Button
+        android:id="@+id/alert_ignore_btn"
+        android:layout_width="match_parent"
+        android:layout_height="80dp"
+        android:text="@string/ignore"
+        android:textSize="24sp"
+        android:textStyle="bold"
+        android:textColor="@android:color/white"
+        android:background="@color/alert_dark_red"
+        android:elevation="6dp" />
+
+</LinearLayout>
